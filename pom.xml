@@ -453,6 +453,16 @@
                 </plugins>
             </build>
         </profile>
+
+        <profile>
+            <id>jdk17+</id>
+            <activation>
+                <jdk>[17,)</jdk>
+            </activation>
+            <properties>
+                <version.org.gradle.gradle-tooling-api>9.1.0</version.org.gradle.gradle-tooling-api>
+            </properties>
+        </profile>
     </profiles>
 
 </project>
