@@ -6,7 +6,7 @@
     <parent>
         <groupId>co.luminositylabs.oss.org.jboss.shrinkwrap.resolver</groupId>
         <artifactId>shrinkwrap-resolver-parent</artifactId>
-        <version>3.3.8-SNAPSHOT</version>
+        <version>3.3.8</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
