@@ -61,11 +61,11 @@ class InvokerEquippedEmbeddedMavenForMultiModuleSampleTestCase {
 
         BuiltProject builtProject = EmbeddedMaven
             .withMavenInvokerSet(request, invoker)
-            .useMaven3Version("3.10.0")
+            .useMaven3Version("3.10.2")
             .build();
         builtProject.setMavenLog(logBuffer.toString());
 
-        verifyMavenVersion(builtProject, "3.10.0");
+        verifyMavenVersion(builtProject, "3.10.2");
         verifyMultiModuleSample(builtProject, true);
     }
 
